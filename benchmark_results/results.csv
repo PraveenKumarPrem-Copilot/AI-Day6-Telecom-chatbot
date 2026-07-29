@@ -1,0 +1,31 @@
+strategy,question_id,question_text,run_idx,routed_model,latency_ms,prompt_tokens,completion_tokens,approx_cost_usd,pass,cache_hit,mode
+baseline_large_long,Q1,What's my current account balance?,1,gpt-4-turbo,4560.21,3127,22,0.031930,PASS,0,real_api
+baseline_large_long,Q1,What's my current account balance?,2,gpt-4-turbo,2653.96,3127,22,0.031930,PASS,0,real_api
+baseline_large_long,Q2,Why was I charged a late fee this month?,1,gpt-4-turbo,3184.25,3130,38,0.032440,PASS,0,real_api
+baseline_large_long,Q2,Why was I charged a late fee this month?,2,gpt-4-turbo,3174.14,3130,38,0.032440,PASS,0,real_api
+baseline_large_long,Q3,My internet has been down for three days and I want compensation and an explanation.,1,gpt-4-turbo,2550.14,3136,45,0.032710,PASS,0,real_api
+baseline_large_long,Q3,My internet has been down for three days and I want compensation and an explanation.,2,gpt-4-turbo,2549.40,3136,45,0.032710,PASS,0,real_api
+baseline_large_long,Q4,Can you switch me to a cheaper plan?,1,gpt-4-turbo,2522.63,3129,40,0.032490,PASS,0,real_api
+baseline_large_long,Q4,Can you switch me to a cheaper plan?,2,gpt-4-turbo,3167.48,3129,40,0.032490,PASS,0,real_api
+baseline_large_long,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",1,gpt-4-turbo,3053.00,3139,33,0.032380,PASS,0,real_api
+baseline_large_long,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",2,gpt-4-turbo,3039.89,3139,33,0.032380,PASS,0,real_api
+tiered_routing,Q1,What's my current account balance?,1,gpt-3.5-turbo,2104.00,3127,22,0.001597,PASS,0,real_api
+tiered_routing,Q1,What's my current account balance?,2,gpt-3.5-turbo,2043.38,3127,22,0.001597,PASS,0,real_api
+tiered_routing,Q2,Why was I charged a late fee this month?,1,gpt-4-turbo,2732.79,3130,38,0.032440,PASS,0,real_api
+tiered_routing,Q2,Why was I charged a late fee this month?,2,gpt-4-turbo,3121.67,3130,38,0.032440,PASS,0,real_api
+tiered_routing,Q3,My internet has been down for three days and I want compensation and an explanation.,1,gpt-4-turbo,2830.19,3136,45,0.032710,PASS,0,real_api
+tiered_routing,Q3,My internet has been down for three days and I want compensation and an explanation.,2,gpt-4-turbo,3125.24,3136,45,0.032710,PASS,0,real_api
+tiered_routing,Q4,Can you switch me to a cheaper plan?,1,gpt-3.5-turbo,1695.39,3129,40,0.001625,PASS,0,real_api
+tiered_routing,Q4,Can you switch me to a cheaper plan?,2,gpt-3.5-turbo,2370.05,3129,40,0.001625,PASS,0,real_api
+tiered_routing,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",1,gpt-4-turbo,2929.18,3139,33,0.032380,PASS,0,real_api
+tiered_routing,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",2,gpt-4-turbo,2695.13,3139,33,0.032380,PASS,0,real_api
+large_short_cache,Q1,What's my current account balance?,1,gpt-4-turbo,3466.47,631,22,0.006970,PASS,0,real_api
+large_short_cache,Q1,What's my current account balance?,2,gpt-4-turbo,60.59,631,22,0.006970,PASS,1,real_api
+large_short_cache,Q2,Why was I charged a late fee this month?,1,gpt-4-turbo,2520.42,634,38,0.007480,PASS,0,real_api
+large_short_cache,Q2,Why was I charged a late fee this month?,2,gpt-4-turbo,42.70,634,38,0.007480,PASS,1,real_api
+large_short_cache,Q3,My internet has been down for three days and I want compensation and an explanation.,1,gpt-4-turbo,2959.28,640,45,0.007750,PASS,0,real_api
+large_short_cache,Q3,My internet has been down for three days and I want compensation and an explanation.,2,gpt-4-turbo,57.88,640,45,0.007750,PASS,1,real_api
+large_short_cache,Q4,Can you switch me to a cheaper plan?,1,gpt-4-turbo,3360.97,633,40,0.007530,PASS,0,real_api
+large_short_cache,Q4,Can you switch me to a cheaper plan?,2,gpt-4-turbo,83.26,633,40,0.007530,PASS,1,real_api
+large_short_cache,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",1,gpt-4-turbo,3113.73,643,33,0.007420,PASS,0,real_api
+large_short_cache,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",2,gpt-4-turbo,53.70,643,33,0.007420,PASS,1,real_api

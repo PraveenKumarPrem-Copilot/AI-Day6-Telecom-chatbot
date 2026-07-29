@@ -1,0 +1,76 @@
+strategy,question_id,question_text,run_idx,routed_model,latency_ms,prompt_tokens,completion_tokens,approx_cost_usd,pass,cache_hit
+baseline_large_long,Q1,What's my current account balance?,1,large-model,729.70,3313,26,0.033650,PASS,0
+baseline_large_long,Q1,What's my current account balance?,2,large-model,784.93,3313,26,0.033650,PASS,0
+baseline_large_long,Q1,What's my current account balance?,3,large-model,1077.37,3313,26,0.033650,PASS,0
+baseline_large_long,Q1,What's my current account balance?,4,large-model,791.26,3313,26,0.033650,PASS,0
+baseline_large_long,Q1,What's my current account balance?,5,large-model,705.90,3313,26,0.033650,PASS,0
+baseline_large_long,Q2,Why was I charged a late fee this month?,1,large-model,919.23,3318,45,0.034080,PASS,0
+baseline_large_long,Q2,Why was I charged a late fee this month?,2,large-model,742.94,3318,45,0.034080,PASS,0
+baseline_large_long,Q2,Why was I charged a late fee this month?,3,large-model,990.87,3318,45,0.034080,PASS,0
+baseline_large_long,Q2,Why was I charged a late fee this month?,4,large-model,961.37,3318,45,0.034080,PASS,0
+baseline_large_long,Q2,Why was I charged a late fee this month?,5,large-model,740.66,3318,45,0.034080,PASS,0
+baseline_large_long,Q3,My internet has been down for three days and I want compensation and an explanation.,1,large-model,1086.17,3326,54,0.034340,PASS,0
+baseline_large_long,Q3,My internet has been down for three days and I want compensation and an explanation.,2,large-model,759.04,3326,54,0.034340,PASS,0
+baseline_large_long,Q3,My internet has been down for three days and I want compensation and an explanation.,3,large-model,923.54,3326,54,0.034340,PASS,0
+baseline_large_long,Q3,My internet has been down for three days and I want compensation and an explanation.,4,large-model,699.93,3326,54,0.034340,PASS,0
+baseline_large_long,Q3,My internet has been down for three days and I want compensation and an explanation.,5,large-model,1044.16,3326,54,0.034340,PASS,0
+baseline_large_long,Q4,Can you switch me to a cheaper plan?,1,large-model,1102.01,3317,46,0.034090,PASS,0
+baseline_large_long,Q4,Can you switch me to a cheaper plan?,2,large-model,1191.10,3317,46,0.034090,PASS,0
+baseline_large_long,Q4,Can you switch me to a cheaper plan?,3,large-model,962.03,3317,46,0.034090,PASS,0
+baseline_large_long,Q4,Can you switch me to a cheaper plan?,4,large-model,1049.38,3317,46,0.034090,PASS,0
+baseline_large_long,Q4,Can you switch me to a cheaper plan?,5,large-model,1032.23,3317,46,0.034090,PASS,0
+baseline_large_long,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",1,large-model,747.91,3329,38,0.034050,PASS,0
+baseline_large_long,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",2,large-model,812.69,3329,38,0.034050,PASS,0
+baseline_large_long,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",3,large-model,766.16,3329,38,0.034050,PASS,0
+baseline_large_long,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",4,large-model,791.72,3329,38,0.034050,PASS,0
+baseline_large_long,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",5,large-model,899.12,3329,38,0.034050,PASS,0
+tiered_routing,Q1,What's my current account balance?,1,small-model,287.00,3313,26,0.010095,PASS,0
+tiered_routing,Q1,What's my current account balance?,2,small-model,456.44,3313,26,0.010095,PASS,0
+tiered_routing,Q1,What's my current account balance?,3,small-model,420.61,3313,26,0.010095,PASS,0
+tiered_routing,Q1,What's my current account balance?,4,small-model,393.05,3313,26,0.010095,PASS,0
+tiered_routing,Q1,What's my current account balance?,5,small-model,304.59,3313,26,0.010095,PASS,0
+tiered_routing,Q2,Why was I charged a late fee this month?,1,large-model,1079.08,3318,45,0.034080,PASS,0
+tiered_routing,Q2,Why was I charged a late fee this month?,2,large-model,1049.47,3318,45,0.034080,PASS,0
+tiered_routing,Q2,Why was I charged a late fee this month?,3,large-model,1129.38,3318,45,0.034080,PASS,0
+tiered_routing,Q2,Why was I charged a late fee this month?,4,large-model,686.94,3318,45,0.034080,PASS,0
+tiered_routing,Q2,Why was I charged a late fee this month?,5,large-model,812.08,3318,45,0.034080,PASS,0
+tiered_routing,Q3,My internet has been down for three days and I want compensation and an explanation.,1,large-model,1137.03,3326,54,0.034340,PASS,0
+tiered_routing,Q3,My internet has been down for three days and I want compensation and an explanation.,2,large-model,903.17,3326,54,0.034340,PASS,0
+tiered_routing,Q3,My internet has been down for three days and I want compensation and an explanation.,3,large-model,916.78,3326,54,0.034340,PASS,0
+tiered_routing,Q3,My internet has been down for three days and I want compensation and an explanation.,4,large-model,979.76,3326,54,0.034340,PASS,0
+tiered_routing,Q3,My internet has been down for three days and I want compensation and an explanation.,5,large-model,795.44,3326,54,0.034340,PASS,0
+tiered_routing,Q4,Can you switch me to a cheaper plan?,1,small-model,323.42,3317,46,0.010227,PASS,0
+tiered_routing,Q4,Can you switch me to a cheaper plan?,2,small-model,484.71,3317,46,0.010227,PASS,0
+tiered_routing,Q4,Can you switch me to a cheaper plan?,3,small-model,293.16,3317,46,0.010227,PASS,0
+tiered_routing,Q4,Can you switch me to a cheaper plan?,4,small-model,437.61,3317,46,0.010227,PASS,0
+tiered_routing,Q4,Can you switch me to a cheaper plan?,5,small-model,213.05,3317,46,0.010227,PASS,0
+tiered_routing,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",1,large-model,967.08,3329,38,0.034050,PASS,0
+tiered_routing,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",2,large-model,946.41,3329,38,0.034050,PASS,0
+tiered_routing,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",3,large-model,938.89,3329,38,0.034050,PASS,0
+tiered_routing,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",4,large-model,1025.81,3329,38,0.034050,PASS,0
+tiered_routing,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",5,large-model,1187.88,3329,38,0.034050,PASS,0
+large_short_cache,Q1,What's my current account balance?,1,large-model,1002.51,668,26,0.007200,PASS,0
+large_short_cache,Q1,What's my current account balance?,2,large-model,74.29,668,26,0.007200,PASS,1
+large_short_cache,Q1,What's my current account balance?,3,large-model,67.11,668,26,0.007200,PASS,1
+large_short_cache,Q1,What's my current account balance?,4,large-model,53.76,668,26,0.007200,PASS,1
+large_short_cache,Q1,What's my current account balance?,5,large-model,72.63,668,26,0.007200,PASS,1
+large_short_cache,Q2,Why was I charged a late fee this month?,1,large-model,870.98,673,45,0.007630,PASS,0
+large_short_cache,Q2,Why was I charged a late fee this month?,2,large-model,63.05,673,45,0.007630,PASS,1
+large_short_cache,Q2,Why was I charged a late fee this month?,3,large-model,88.02,673,45,0.007630,PASS,1
+large_short_cache,Q2,Why was I charged a late fee this month?,4,large-model,84.34,673,45,0.007630,PASS,1
+large_short_cache,Q2,Why was I charged a late fee this month?,5,large-model,53.90,673,45,0.007630,PASS,1
+large_short_cache,Q3,My internet has been down for three days and I want compensation and an explanation.,1,large-model,789.54,681,54,0.007890,PASS,0
+large_short_cache,Q3,My internet has been down for three days and I want compensation and an explanation.,2,large-model,86.51,681,54,0.007890,PASS,1
+large_short_cache,Q3,My internet has been down for three days and I want compensation and an explanation.,3,large-model,83.64,681,54,0.007890,PASS,1
+large_short_cache,Q3,My internet has been down for three days and I want compensation and an explanation.,4,large-model,55.29,681,54,0.007890,PASS,1
+large_short_cache,Q3,My internet has been down for three days and I want compensation and an explanation.,5,large-model,72.51,681,54,0.007890,PASS,1
+large_short_cache,Q4,Can you switch me to a cheaper plan?,1,large-model,789.98,672,46,0.007640,PASS,0
+large_short_cache,Q4,Can you switch me to a cheaper plan?,2,large-model,78.37,672,46,0.007640,PASS,1
+large_short_cache,Q4,Can you switch me to a cheaper plan?,3,large-model,67.29,672,46,0.007640,PASS,1
+large_short_cache,Q4,Can you switch me to a cheaper plan?,4,large-model,79.47,672,46,0.007640,PASS,1
+large_short_cache,Q4,Can you switch me to a cheaper plan?,5,large-model,66.82,672,46,0.007640,PASS,1
+large_short_cache,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",1,large-model,802.42,684,38,0.007600,PASS,0
+large_short_cache,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",2,large-model,41.35,684,38,0.007600,PASS,1
+large_short_cache,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",3,large-model,86.86,684,38,0.007600,PASS,1
+large_short_cache,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",4,large-model,84.07,684,38,0.007600,PASS,1
+large_short_cache,Q5,"I was charged twice for the same bill, please fix this and tell me when it happened.",5,large-model,82.07,684,38,0.007600,PASS,1
